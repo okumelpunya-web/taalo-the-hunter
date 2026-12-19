@@ -1,5 +1,6 @@
 #!/bin/bash
 set -e
+for f in index.html manifest.webmanifest sw.js; do if [ -f "$f.txt" ]; then mv "$f.txt" "$f"; fi; done
 mkdir -p www/fonts www/icons assets
 mv index.html manifest.webmanifest sw.js www/
 mv fonts.css www/fonts/
