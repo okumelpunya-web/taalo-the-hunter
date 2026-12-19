@@ -1,0 +1,9 @@
+{
+  "appId": "id.taalo.hunter",
+  "appName": "TAALO THE HUNTER",
+  "webDir": "www",
+  "backgroundColor": "#e8dcc0",
+  "android": {
+    "allowMixedContent": false
+  }
+}
